@@ -1,0 +1,20 @@
+[package]
+name = "primes"
+version = "0.1.0"
+edition = "2021"
+description = "A command-line application that prints prime numbers up to a specified limit"
+license = "MIT"
+authors = ["Ruben Pozo Molina"]
+
+[dependencies]
+clap = { version = "4.4", features = ["derive"] }
+env_logger = "0.10"
+log = "0.4"
+
+[dev-dependencies]
+assert_cmd = "2.0"
+predicates = "3.0"
+
+[profile.release]
+opt-level = 3
+lto = true
